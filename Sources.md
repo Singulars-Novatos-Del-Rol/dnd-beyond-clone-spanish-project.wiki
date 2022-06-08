@@ -13,3 +13,7 @@ https://www.dndbeyond.com/
 Estructura
 
 http://go.bubbl.us/cb98ed/fbd6?/Personaje
+
+Base de datos(sin completar)
+
+https://drive.google.com/drive/folders/1NmxJhRFSRVld95l5YAAfyOphWvjWsr7k
