@@ -1,7 +1,15 @@
-Simulador de combate - https://www.dndcombat.com/dndcombat/Welcome.do?page=Fight
+Simulador de combate
 
-Info General - https://5e.tools/
+https://www.dndcombat.com/dndcombat/Welcome.do?page=Fight
+
+Info General
+
+https://5e.tools/
 
 https://app.roll20.net/
 
 https://www.dndbeyond.com/
+
+Estructura
+
+http://go.bubbl.us/cb98ed/fbd6?/Personaje
