@@ -2,17 +2,24 @@ Simulador de combate
 
 https://www.dndcombat.com/dndcombat/Welcome.do?page=Fight
 
+--------------------------------------------------------------------------------------------------------
+
 Info General
 
 https://5e.tools/
+https://github.com/5etools-mirror-1/5etools-mirror-1.github.io
 
 https://app.roll20.net/
 
 https://www.dndbeyond.com/
 
+
+---------------------------------------------------------------------------------------------------------
 Estructura
 
 http://go.bubbl.us/cb98ed/fbd6?/Personaje
+
+
 
 Base de datos(sin completar)
 
