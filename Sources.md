@@ -18,6 +18,8 @@ Estructura
 
 http://go.bubbl.us/cb98ed/fbd6?/Personaje
 
+---------------------------------------------------------------------------------------------------------
+
 Simulador de combate
 
 https://www.dndcombat.com/dndcombat/Welcome.do?page=Fight
