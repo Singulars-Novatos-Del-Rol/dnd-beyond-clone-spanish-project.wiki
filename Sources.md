@@ -1,3 +1,5 @@
 Simulador de combate - https://www.dndcombat.com/dndcombat/Welcome.do?page=Fight
+
 Info General - https://5e.tools/
+
 https://app.roll20.net/
